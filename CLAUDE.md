@@ -4,8 +4,8 @@ Servidor offline de bolso no ESP32-S3. Fork do Jcorp Nomad, com interface em por
 
 - Fork: github.com/Kovalsck/atlas-nomad
 - Upstream (original): github.com/Jstudner/jcorp-nomad
-- Licença: CC BY-NC-SA 4.0. O ARX mantém a licença e os créditos do Jcorp Nomad. Uso pessoal e presentes, nunca venda.
-- Notas no Obsidian (só no T480): ~/Documents/Obsidian/Atlas/09 Electronics/Nomad/Nomad.md. Plano geral: ~/Documents/Obsidian/Atlas/08 Home Lab/Plano - caixa única e kit de viagem.md.
+- Licença: GPL-3.0-or-later (firmware, páginas, Nomad Tools) e CC BY-SA 4.0 (caixas `.stl`), conforme `LICENSING.md`. O ARX mantém as licenças e os créditos. Quem ganha um ARX tem direito ao código daquela versão: link para a release do fork na página "Sobre". Nome e logo "Jcorp Nomad" não vêm com a licença: usar o nome ARX, "baseado no Jcorp Nomad" pode.
+- Notas no Obsidian (só no T480): ~/Documents/Obsidian/Atlas/04 Electronics/Nomad/Nomad.md. Plano geral: ~/Documents/Obsidian/Atlas/02 Home Lab/Plano - caixa única e kit de viagem.md.
 
 ## Fase atual
 
@@ -45,7 +45,7 @@ Planejamento. Nada de compilar, gravar ou montar até o dono pedir. Conversar so
 - Um passo por vez quando ele precisar agir (ligar placa, apertar BOOT, testar no celular).
 - Um valor fixo por configuração, nunca faixa.
 - Nada inventado: versão, pino, biblioteca ou link só depois de conferir no repositório ou na documentação oficial.
-- Senhas novas: mostrar no chat e salvar só em ~/Documents/Obsidian/Atlas/08 Home Lab/Credentials.md. Nunca no repositório.
+- Senhas novas: mostrar no chat e salvar só em ~/Documents/Obsidian/Atlas/02 Home Lab/Credentials.md. Nunca no repositório.
 - Obsidian: ao terminar cada sessão no T480, atualizar "Nomad.md" (estado, decisões, próximo passo), apagando o que ficou velho. Na nuvem não há Obsidian: deixar o próximo passo na descrição do PR.
 
 ## Skills
