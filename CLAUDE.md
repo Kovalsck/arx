@@ -2,7 +2,7 @@
 
 Servidor offline de bolso no ESP32-S3. Fork do Jcorp Nomad, com interface em português, dashboards e funções novas.
 
-- Fork: github.com/Kovalsck/atlas-nomad
+- Fork: github.com/Kovalsck/arx (antes atlas-nomad). Cópia no T480: ~/Documents/arx
 - Upstream (original): github.com/Jstudner/jcorp-nomad
 - Licença: GPL-3.0-or-later (firmware, páginas, Nomad Tools) e CC BY-SA 4.0 (caixas `.stl`), conforme `LICENSING.md`. O ARX mantém as licenças e os créditos. Quem ganha um ARX tem direito ao código daquela versão: link para a release do fork na página "Sobre". Nome e logo "Jcorp Nomad" não vêm com a licença: usar o nome ARX, "baseado no Jcorp Nomad" pode.
 - Notas no Obsidian (só no T480): ~/Documents/Obsidian/Atlas/04 Electronics/Nomad/Nomad.md. Plano geral: ~/Documents/Obsidian/Atlas/02 Home Lab/Plano - caixa única e kit de viagem.md.
